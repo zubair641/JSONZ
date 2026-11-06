@@ -214,6 +214,66 @@
   .owner-container{ flex-direction: column; }
   .owner-img-box{ width: 100%; height: 450px; flex: auto; }
 }
+
+.jsonz-stats{
+  width: 100%;
+  background: #f9f7f6;
+  border-bottom: 4px solid #f5b301;
+  padding: 28px 10px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.jsonz-box{
+  flex: 1;
+  min-width: 140px;
+  max-width: 280px;
+  text-align: center;
+  color: #fff;
+}
+.jsonz-box .num{
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.jsonz-box .title{
+  color: #f5b301;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+.jsonz-box .sub{
+  color: #6c1b1b;
+  font-size: 12px;
+  margin-top: 2px;
+}
+.jsonz-line{
+  width: 1px;
+  height: 60px;
+  background: rgba(255,255,255,0.25);
+}
+
+/* MOBILE KE LIYE */
+@media (max-width: 600px){
+  .jsonz-stats{
+    flex-direction: column;
+    gap: 22px;
+    padding: 30px 15px;
+  }
+  .jsonz-line{
+    width: 60px;
+    height: 1px;
+  }
+  .jsonz-box .num{
+    font-size: 30px;
+  }
+}
+.num{
+  color: coral;
+}
 </style>
 
 
@@ -233,7 +293,7 @@
       <img src="images/bossayubkhan.jpg" alt="Owner - Juma Khan & Sons">
     </div>
 
-    <!-- RIGHT - Owner Details (Pehle wala text same) -->
+   
     <div class="owner-details">
       <h2>Message From The Owner</h2>
       <h3>Mr. Ayub Khan</h3>
@@ -257,6 +317,39 @@
         </div>
       </div>
     </div>
+  
+
+<div class="jsonz-stats">
+  <div class="jsonz-box">
+    <div style="font-size:30px;">🏗️</div>
+    <div class="num">500+</div>
+    <div class="title">Projects Delivered</div>
+    <div class="sub">Gilgit - Hunza - Skardu - Ghizer</div>
+  </div>
+
+  <div class="jsonz-line"></div>
+
+  <div class="jsonz-box">
+    <div style="font-size:30px;">✅</div>
+    <div class="num">100%</div>
+    <div class="title">Original Guarantee</div>
+    <div class="sub">Bill + Warranty</div>
+  </div>
+
+  <div class="jsonz-line"></div>
+
+  <div class="jsonz-box">
+    <div style="font-size:30px;">🤝</div>
+    <div class="num">4+ Brands</div>
+    <div class="title">Authorized Distributor</div>
+    <div class="sub">Hydroplast • Popular • IIL • Golden Dynamics</div>
+  </div>
+</div>
+
+
+
+
+</div>
 
   </div>
 </section>
