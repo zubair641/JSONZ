@@ -70,11 +70,16 @@ body { font-family: Arial, sans-serif;
 
 
 /* ===== HERO SECTION - NO GAP ===== */
-.main1 { background: #221a14; padding: 30px 0px 0px 0px; }
-.hero-section h1 { color: white; font-weight: 650; font-size: 32px; line-height: 1.2; margin-top: 30px; }
+.main1 { background: #221a14;
+   padding: 30px 0px 0px 0px; }
+.hero-section h1 { color: white; 
+  font-weight: 650; font-size: 32px; 
+  line-height: 1.2; margin-top: 30px; }
 .hero-section h1 span { color: #f17116; }
-.hero-section .lead { color: #ccc; font-size: 16px; margin-top: 25px; }
-.hero-section .lead span { color: #f17116; font-weight: 700; }
+.hero-section .lead { color: #ccc; 
+  font-size: 16px; margin-top: 25px; }
+.hero-section .lead span { color: #f17116;
+   font-weight: 700; }
 
 .btn-group { display: flex; gap: 12px; justify-content: center; margin: 20px 0; flex-wrap: wrap; }
 .btn-view { background: white;
@@ -142,7 +147,7 @@ body { font-family: Arial, sans-serif;
 
   @media (max-width:768px){
     #para{
-      font-size: 10px;
+      font-size: 12px;
     }
   }
 
@@ -417,6 +422,7 @@ body { font-family: Arial, sans-serif;
   position: relative !important;
   bottom: -95px !important;
 }
+
 
 
  
